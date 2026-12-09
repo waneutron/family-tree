@@ -1,6 +1,6 @@
 # 🌳 Family Heritage Tree: A JSON-Driven Web App with Vanilla JavaScript and MVC
 
-**Course:** ITT588 · **Lab Work 4** · **Author:** _Your Name / Student ID_
+**Course:** ITT588 · **Lab Work 4** · **Author:** MUHAMMAD SYAZWAN 2026124393
 **Live demo:** _https://your-username.github.io/family-tree/_ (enable GitHub Pages)
 
 > Replace the placeholder names, links and screenshots below with your own before submitting.
