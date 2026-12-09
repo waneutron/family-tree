@@ -27,6 +27,12 @@ export class FamilyModel {
     return Math.floor((end - new Date(p.dob)) / 31557600000);
   }
   isAlive(p) { return !p.dateOfDeath; }
+  stats() {
+    const g = p => { const a = [this.father(p), this.mother(p)].filter(Boolean).map(g); return a.length ? 1 + Math.max(...a) : 0; };
+    const living = this.people.filter(p => this.isAlive(p)).length;
+    return { Members: this.people.length, Generations: Math.max(...this.people.map(g)) + 1, Living: living, Remembered: this.people.length - living, Places: this.values("address").length };
+  }
+  relatives(p) { return [this.father(p), this.mother(p), ...this.spouses(p).map(s => s.person), ...this.children(p), ...this.siblings(p)].filter(Boolean); }
   values(key) { return [...new Set(this.people.map(p => p[key]).filter(Boolean))].sort(); }
   /* returns Set of ids matching all active filters */
   filter({ q = "", gender = "", address = "", status = "" }) {
