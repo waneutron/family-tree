@@ -1,9 +1,7 @@
 # 🌳 Family Heritage Tree: A JSON-Driven Web App with Vanilla JavaScript and MVC
 
 **Course:** ITT588 · **Lab Work 4** · **Author:** MUHAMMAD SYAZWAN 2026124393
-**Live demo:** _https://your-username.github.io/family-tree/_ (enable GitHub Pages)
-
-> Replace the placeholder names, links and screenshots below with your own before submitting.
+**Live demo:** https://waneutron.github.io/family-tree/
 
 ## 1. Introduction
 
@@ -23,22 +21,28 @@ This lab builds a front-end application that reads a family heritage dataset fro
 The JSON follows the structure of the sample `people.json` provided in the lab (a `title` plus a `people` array). Each person has:
 
 ```json
-{
-  "id": "p3",
-  "name": "Hassan Rahman",
-  "gender": "male",
-  "photo": "",
-  "phone": "",
-  "address": "Melaka",
-  "dob": "1968-01-15",
-  "dateOfDeath": "",
-  "profession": "Teacher",
-  "bloodGroup": "O+",
-  "fatherId": "p1",
-  "motherId": "p2",
-  "spouses": [{ "id": "p4", "status": "married" }],
-  "isInLaw": false
-}
+"title": "Bennett Family Tree",
+  "people": [
+    {
+      "id": "p1",
+      "name": "Arthur Bennett",
+      "gender": "male",
+      "photo": "",
+      "phone": "",
+      "address": "Riverton",
+      "dob": "1928-04-12",
+      "dateOfDeath": "2009-11-03",
+      "profession": "Farmer",
+      "bloodGroup": "O+",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        {
+          "id": "p2",
+          "status": "married"
+        }
+      ],
+      "isInLaw": false
 ```
 
 Relationships are stored as **ids**, not nested objects. Parents come from `fatherId`/`motherId`, children and siblings are derived by lookup, and `isInLaw` tells the tree which people are bloodline roots. The file in `data/people.json` has 9 members across 3 generations; swap in your own family.
@@ -92,9 +96,8 @@ children(p) {
 
 | Tree page | Filter | Profile page |
 |---|---|---|
-| ![tree](screenshots/tree.png) | ![filter](screenshots/filter.png) | ![profile](screenshots/profile.png) |
+| ![tree](screenshots/tree.png)
 
-_Add your own screenshots to a `screenshots/` folder._
 
 ## 6. How to run
 
