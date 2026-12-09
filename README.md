@@ -94,7 +94,7 @@ children(p) {
 
 ## 5. Screenshots
 
-| Tree page | Filter | Profile page |
+| Tree page |
 |---|---|---|
 | ![tree](screenshots/tree.png)
 
@@ -104,7 +104,7 @@ children(p) {
 `fetch()` cannot read local files via `file://`, so serve the folder over HTTP:
 
 ```bash
-git clone https://github.com/your-username/family-tree.git
+git clone https://github.com/waneutron/family-tree.git
 cd family-tree
 python3 -m http.server 8000      # or: npx serve
 # open http://localhost:8000
@@ -117,7 +117,6 @@ To publish: **Settings → Pages → Deploy from branch → main / root**.
 1. Edit `data/people.json`. Give each person a unique `id`.
 2. Set `fatherId` and `motherId` for children, and add both partners to each other's `spouses`.
 3. Mark partners who married into the family with `"isInLaw": true`.
-4. Optionally put an image path in `photo`.
 
 ## 8. Reflection
 
