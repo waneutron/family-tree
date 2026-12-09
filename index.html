@@ -10,8 +10,9 @@
   <select id="gender"><option value="">Any gender</option><option>male</option><option>female</option></select>
   <select id="address"><option value="">Any place</option></select>
   <select id="status"><option value="">Living &amp; remembered</option><option value="alive">Living</option><option value="deceased">Remembered</option></select>
-  <button id="reset">Reset</button><span id="count"></span>
+  <button id="reset">Reset</button><span class="tools"><button id="zout" title="Zoom out">−</button><button id="zin" title="Zoom in">＋</button><button id="expand">Expand all</button><button id="collapse">Collapse all</button></span><span id="count"></span>
 </section>
-<div class="legend"><i class="m"></i>Male <i class="f"></i>Female <i class="d"></i>Deceased ✝ <span>♥ married · click a card for details</span></div>
+<div class="legend"><i class="m"></i>Male <i class="f"></i>Female <i class="d"></i>Deceased ✝ <span>♥ married · click a card · drag to pan · ctrl+scroll to zoom</span></div>
 <main><div id="tree" class="tree">Loading…</div></main>
+<aside id="drawer" class="drawer"></aside>
 <script type="module" src="js/controller.js"></script></body></html>
