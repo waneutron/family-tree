@@ -1,0 +1,11 @@
+{"title":"Rahman Family Tree","people":[
+{"id":"p1","name":"Abdul Rahman","gender":"male","photo":"","phone":"","address":"Melaka","dob":"1940-03-12","dateOfDeath":"2012-08-01","profession":"Farmer","bloodGroup":"O+","fatherId":null,"motherId":null,"spouses":[{"id":"p2","status":"married"}],"isInLaw":false},
+{"id":"p2","name":"Aminah Yusof","gender":"female","photo":"","phone":"","address":"Melaka","dob":"1944-06-20","dateOfDeath":"","profession":"Seamstress","bloodGroup":"A+","fatherId":null,"motherId":null,"spouses":[{"id":"p1","status":"married"}],"isInLaw":true},
+{"id":"p3","name":"Hassan Rahman","gender":"male","photo":"","phone":"","address":"Melaka","dob":"1968-01-15","dateOfDeath":"","profession":"Teacher","bloodGroup":"O+","fatherId":"p1","motherId":"p2","spouses":[{"id":"p4","status":"married"}],"isInLaw":false},
+{"id":"p4","name":"Zainab Ali","gender":"female","photo":"","phone":"","address":"Melaka","dob":"1971-09-09","dateOfDeath":"","profession":"Nurse","bloodGroup":"B+","fatherId":null,"motherId":null,"spouses":[{"id":"p3","status":"married"}],"isInLaw":true},
+{"id":"p5","name":"Salmah Rahman","gender":"female","photo":"","phone":"","address":"Johor Bahru","dob":"1972-11-02","dateOfDeath":"","profession":"Pharmacist","bloodGroup":"A+","fatherId":"p1","motherId":"p2","spouses":[{"id":"p6","status":"married"}],"isInLaw":false},
+{"id":"p6","name":"Kamal Ibrahim","gender":"male","photo":"","phone":"","address":"Johor Bahru","dob":"1970-05-25","dateOfDeath":"","profession":"Accountant","bloodGroup":"O-","fatherId":null,"motherId":null,"spouses":[{"id":"p5","status":"married"}],"isInLaw":true},
+{"id":"p7","name":"Aiman Rahman","gender":"male","photo":"","phone":"","address":"Melaka","dob":"1996-02-14","dateOfDeath":"","profession":"Software Developer","bloodGroup":"O+","fatherId":"p3","motherId":"p4","spouses":[],"isInLaw":false},
+{"id":"p8","name":"Nadia Rahman","gender":"female","photo":"","phone":"","address":"Kuala Lumpur","dob":"1999-07-30","dateOfDeath":"","profession":"Graphic Designer","bloodGroup":"B+","fatherId":"p3","motherId":"p4","spouses":[],"isInLaw":false},
+{"id":"p9","name":"Irfan Ibrahim","gender":"male","photo":"","phone":"","address":"Johor Bahru","dob":"2001-10-10","dateOfDeath":"","profession":"Student","bloodGroup":"A+","fatherId":"p6","motherId":"p5","spouses":[],"isInLaw":false}
+]}
