@@ -1,11 +1,17 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Family Tree</title><link rel="stylesheet" href="css/style.css"></head><body>
-<header><h1 id="title">Family Tree</h1>
-<div class="filters">
-<input id="q" type="search" placeholder="Search name or profession">
-<select id="gender"><option value="">Any gender</option><option>male</option><option>female</option></select>
-<select id="address"><option value="">Any address</option></select>
-<select id="status"><option value="">Alive &amp; deceased</option><option value="alive">Alive</option><option value="deceased">Deceased</option></select>
-<button id="reset">Reset</button><span id="count"></span></div></header>
+<header class="hero">
+  <p class="eyebrow">Family Heritage</p>
+  <h1 id="title">Family Tree</h1>
+  <div id="stats" class="stats"></div>
+</header>
+<section class="toolbar">
+  <input id="q" type="search" placeholder="🔍  Search name or profession">
+  <select id="gender"><option value="">Any gender</option><option>male</option><option>female</option></select>
+  <select id="address"><option value="">Any place</option></select>
+  <select id="status"><option value="">Living &amp; remembered</option><option value="alive">Living</option><option value="deceased">Remembered</option></select>
+  <button id="reset">Reset</button><span id="count"></span>
+</section>
+<div class="legend"><i class="m"></i>Male <i class="f"></i>Female <i class="d"></i>Deceased ✝ <span>♥ married · click a card for details</span></div>
 <main><div id="tree" class="tree">Loading…</div></main>
 <script type="module" src="js/controller.js"></script></body></html>
