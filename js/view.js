@@ -21,9 +21,16 @@ export class TreeView {
       const kids = model.children(p).filter(c => !seen.has(c.id));
       kids.forEach(k => seen.add(k.id));
       return `<li><div class="couple">${card(p, model)}${sp.map(s => `<span class="heart">♥</span>${card(s, model)}`).join("")}</div>
-        ${kids.length ? `<ul>${kids.map(node).join("")}</ul>` : ""}</li>`;
+        ${kids.length ? `<button class="tog" title="Collapse / expand branch"></button><ul>${kids.map(node).join("")}</ul>` : ""}</li>`;
     };
     this.root.innerHTML = `<ul>${model.roots().map(node).join("")}</ul>`;
+  }
+  focus(ids, selId) {
+    this.root.querySelectorAll(".card").forEach(c => {
+      c.classList.toggle("fade", !!ids && !ids.has(c.dataset.id));
+      c.classList.toggle("rel", !!ids && ids.has(c.dataset.id));
+      c.classList.toggle("sel", c.dataset.id === selId);
+    });
   }
   highlight(ids, active) {
     this.root.querySelectorAll(".card").forEach(c => {
@@ -53,4 +60,20 @@ export function renderProfile(root, p, m) {
     ${list("Spouse(s)", m.spouses(p).map(s => s.person).filter(Boolean))}
     ${list("Children", m.children(p))}
     ${list("Siblings", m.siblings(p))}`;
+}
+
+export function renderStats(el, s) {
+  el.innerHTML = Object.entries(s).map(([k, n]) => `<div><b>${n}</b><span>${k}</span></div>`).join("");
+}
+
+export function renderDrawer(el, p, m) {
+  const chip = x => `<button class="chip ${x.gender}" data-id="${x.id}">${esc(x.name)}</button>`;
+  const sec = (t, a) => a.length ? `<h4>${t}</h4><div class="chips">${a.map(chip).join("")}</div>` : "";
+  el.innerHTML = `<button class="x" id="close" aria-label="Close">✕</button>
+    <div class="dhead ${p.gender}"><span class="avatar big">${esc(p.name[0])}</span><h2>${esc(p.name)}</h2>
+    <p class="sub">${esc(p.profession)} · ${m.isAlive(p) ? "age " + m.age(p) : "died aged " + m.age(p) + " ✝"}</p></div>
+    <dl><dt>Born</dt><dd>${esc(p.dob)}</dd><dt>Place</dt><dd>${esc(p.address)}</dd><dt>Blood</dt><dd>${esc(p.bloodGroup)}</dd></dl>
+    ${sec("Parents", [m.father(p), m.mother(p)].filter(Boolean))}${sec("Spouse", m.spouses(p).map(s => s.person).filter(Boolean))}
+    ${sec("Children", m.children(p))}${sec("Siblings", m.siblings(p))}
+    <a class="full" href="person.html?id=${p.id}">Open full profile →</a>`;
 }
