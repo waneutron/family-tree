@@ -94,9 +94,7 @@ children(p) {
 
 ## 5. Screenshots
 
-| Tree page |
-|---|---|---|
-| ![tree](screenshot/tree.png)
+(screenshot/tree.png)
 
 
 ## 6. How to run
