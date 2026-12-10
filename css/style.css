@@ -1,5 +1,5 @@
-:root{--bg:#faf6ef;--paper:#fffdf8;--ink:#2b2a28;--mute:#7a746a;--line:#d8cfbe;--m:#2f6fa8;--m2:#6aa6d8;--f:#c2477a;--f2:#ee93b7;--gold:#e0a82e;--g1:#2f4a3a;--g2:#4f7a5a;--shadow:0 4px 14px rgba(60,45,20,.12)}
-@media(prefers-color-scheme:dark){:root{--bg:#171a18;--paper:#20241f;--ink:#efeae0;--mute:#a59f93;--line:#3d443b;--shadow:0 4px 14px rgba(0,0,0,.45)}}
+:root{color-scheme:light;--bg:#faf6ef;--paper:#fffdf8;--ink:#2b2a28;--mute:#7a746a;--line:#d8cfbe;--m:#2f6fa8;--m2:#6aa6d8;--f:#c2477a;--f2:#ee93b7;--gold:#e0a82e;--g1:#2f4a3a;--g2:#4f7a5a;--shadow:0 4px 14px rgba(60,45,20,.12)}
+
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif}
@@ -74,7 +74,7 @@ main{cursor:grab}main.panning{cursor:grabbing;user-select:none}
 .g0,.gg0{--gc:#ef6f6c}.g1,.gg1{--gc:#f5a623}.g2,.gg2{--gc:#3cb371}.g3,.gg3{--gc:#29a3c7}.g4,.gg4{--gc:#8e6fd8}.g5,.gg5{--gc:#e056a0}
 .legend i[class^=gg]{background:var(--gc)}
 body{background:linear-gradient(180deg,#fff3e0 0,#fde4ef 35%,#e6f4ff 70%,#e9f9ec 100%) fixed}
-@media(prefers-color-scheme:dark){body{background:linear-gradient(180deg,#241a2e,#1a2433 50%,#182a24) fixed}}
+
 .hero{background:linear-gradient(120deg,#7b4fd6,#e0509a,#f5a623,#3cb371,#29a3c7,#7b4fd6);background-size:300% 100%;animation:flow 14s linear infinite}
 @keyframes flow{to{background-position:300% 0}}
 .hero h1::before{content:"🌳 "}.hero h1::after{content:" 🌸"}
@@ -110,8 +110,3 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 main:not(.narrow){background:rgba(255,255,255,.4);backdrop-filter:blur(6px);border:2px solid rgba(255,255,255,.7);border-radius:26px;margin:0 1rem 2rem;box-shadow:0 8px 30px rgba(90,60,140,.2)}
 .legend{width:max-content;max-width:94%;margin:1rem auto;padding:.4rem 1rem;background:rgba(255,255,255,.7);border-radius:999px;color:#4a3a5c}
 .heart{background-clip:padding-box}
-@media(prefers-color-scheme:dark){
- body{background:linear-gradient(135deg,#4b2380,#8a2360,#1f5a8a,#1f7a52,#4b2380) fixed;background-size:300% 300%}
- body::before{opacity:.18}
- main:not(.narrow){background:rgba(0,0,0,.3);border-color:rgba(255,255,255,.15)}
- .legend{background:rgba(0,0,0,.45);color:#eee}}
