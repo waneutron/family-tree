@@ -96,7 +96,7 @@ children(p) {
 
 | Tree page |
 |---|---|---|
-| ![tree](screenshots/tree.png)
+| ![tree](screenshot/tree.png)
 
 
 ## 6. How to run
